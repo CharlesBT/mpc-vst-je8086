@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Gearmulator
+
+- Update to Gearmulator 2.2.30 and carry forward the H8/3002 memory mapping, shared ESP kernels, and zero-lookahead render path. [Local migration checks](docs/tests/2026-12-06-gearmulator-2.2.30.md)
+
 ### Presets
 
 - Recall the plugin's favourites from physical pads with the optional Pad Favourites control on BANKS. [Setup and compatibility checks](docs/tests/2026-12-04-pad-favourites.md)

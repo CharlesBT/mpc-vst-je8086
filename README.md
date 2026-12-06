@@ -3,7 +3,7 @@
 A Roland JP-8000 emulation that runs as a plugin instrument on **Akai MPC Gen2 standalone devices** (MPC Live III and other aarch64 MPCs),
 with a full touchscreen editor and Q-Link control.
 
-It runs the JP-8000's original firmware on the H8/3002 and ESP emulation from [Gearmulator 2.2.28](https://github.com/dsp56300/gearmulator/releases/tag/2.2.28).
+It runs the JP-8000's original firmware on the H8/3002 and ESP emulation from [Gearmulator 2.2.30](https://github.com/dsp56300/gearmulator/releases/tag/2.2.30).
 The port uses the parameter table, bank reader and boot setup from [schwung-je8086](https://github.com/charlesvestal/schwung-je8086).
 The look comes from Gearmulator's "jeTrancy" JE-8086 skin.
 
